@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C/C++
+*.o
+*.out
+*.exe
+*.dSYM/
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Build artifacts
+CMakeCache.txt
+CMakeFiles/

@@ -1,19 +1,20 @@
 # THU-CST-LinuxCPP-2024summer
 
-物理系特有的暑假小学期实践课程。介绍了一些OOP和system编程的内容.
+## Description
 
+This is a summer practical course specifically for Physics Department students at Tsinghua University, covering Object-Oriented Programming (OOP) and system programming topics.
 
+## Structure
 
-### 清华大学学生纪律处分管理规定实施细则
+This repository contains course materials, assignments, and practical exercises for the Linux C++ programming summer session.
 
-#### 第六章　学术不端、违反学习纪律的行为与处分
+## Installation
 
-第二十一条 有下列违反课程学习纪律情形之一的，给予警告以上、留校察看以下处分：
+Clone the repository and ensure you have the following dependencies:
+- C++ compiler (g++ or clang++)
+- CMake (if applicable)
+- Linux environment or WSL
 
-（一）课程作业抄袭严重的；
+## Usage
 
-（二）实验报告抄袭严重或者篡改实验数据的；
-
-（三）期中、期末课程论文抄袭严重的；
-
-（四）在课程学习过程中严重弄虚作假的其他情形。
+Navigate to the relevant exercise or assignment directories and follow the instructions provided in each module.
